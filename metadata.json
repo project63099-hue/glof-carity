@@ -1,0 +1,6 @@
+{
+  "name": "Golf Charity Subscription Platform",
+  "description": "An emotion-driven subscription-based golf performance and charity fundraising platform with monthly draw rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,228 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Sarah Jenkins",
+      "email": "admin@golfcharity.org",
+      "role": "admin",
+      "subscriptionStatus": "active",
+      "subscriptionPlanName": "yearly",
+      "subscriptionRenewalDate": "2027-04-15",
+      "selectedCharityId": "char_save_swings",
+      "charityPercentage": 15,
+      "scores": [
+        {
+          "id": "sc_1",
+          "value": 38,
+          "date": "2026-05-18"
+        },
+        {
+          "id": "sc_2",
+          "value": 42,
+          "date": "2026-05-12"
+        },
+        {
+          "id": "sc_3",
+          "value": 36,
+          "date": "2026-05-02"
+        },
+        {
+          "id": "sc_4",
+          "value": 39,
+          "date": "2026-04-25"
+        },
+        {
+          "id": "sc_5",
+          "value": 31,
+          "date": "2026-04-18"
+        }
+      ],
+      "winningsBalance": 0,
+      "drawTickets": []
+    },
+    {
+      "id": "usr_sub",
+      "name": "Alexander Mercer",
+      "email": "subscriber@golfcharity.org",
+      "role": "subscriber",
+      "subscriptionStatus": "active",
+      "subscriptionPlanName": "yearly",
+      "subscriptionRenewalDate": "2027-03-20",
+      "selectedCharityId": "char_green_canopy",
+      "charityPercentage": 20,
+      "scores": [
+        {
+          "id": "sc_6",
+          "value": 35,
+          "date": "2026-05-20"
+        },
+        {
+          "id": "sc_7",
+          "value": 40,
+          "date": "2026-05-14"
+        },
+        {
+          "id": "sc_8",
+          "value": 38,
+          "date": "2026-05-05"
+        },
+        {
+          "id": "sc_9",
+          "value": 44,
+          "date": "2026-04-28"
+        },
+        {
+          "id": "sc_10",
+          "value": 37,
+          "date": "2026-04-20"
+        }
+      ],
+      "winningsBalance": 450,
+      "drawTickets": []
+    },
+    {
+      "id": "usr_visitor",
+      "name": "Elena Rostova",
+      "email": "visitor@golfcharity.org",
+      "role": "public",
+      "subscriptionStatus": "inactive",
+      "subscriptionPlanName": null,
+      "subscriptionRenewalDate": null,
+      "selectedCharityId": "char_girls_code",
+      "charityPercentage": 10,
+      "scores": [],
+      "winningsBalance": 0,
+      "drawTickets": []
+    }
+  ],
+  "charities": [
+    {
+      "id": "char_green_canopy",
+      "name": "Green Canopy Foundation",
+      "description": "Dedicated to restoring native woodlands, protecting micro-habitats, and establishing inner-city green belts to fight air degradation. Our major campaigns involve reforesting depleted terrain with high-carbon absorbing plants.",
+      "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&q=80&w=800",
+      "featured": true,
+      "totalRaised": 18450,
+      "upcomingEvents": [
+        {
+          "title": "Forest Planting Autumn Run",
+          "date": "2026-09-12",
+          "desc": "Participate in our annual volunteer forest planting session in the highlands."
+        },
+        {
+          "title": "Charity Dinner and Eco-Art Auction",
+          "date": "2026-11-05",
+          "desc": "A sustainable evening with eco-conscious artists and local sustainable dining."
+        }
+      ]
+    },
+    {
+      "id": "char_save_swings",
+      "name": "Beyond the Bounds (Youth Play)",
+      "description": "Eliminating the exclusivity barriers in sports and education by supplying high-performance golf accessories, computing hardware, and professional tutoring to high-potential youth from under-served districts.",
+      "image": "https://images.unsplash.com/photo-1544698310-74ea9d1c8258?auto=format&fit=crop&q=80&w=800",
+      "featured": true,
+      "totalRaised": 24900,
+      "upcomingEvents": [
+        {
+          "title": "Ambassador Open Mentoring Day",
+          "date": "2026-06-18",
+          "desc": "Youth golf introduction hosted by premier European Tour veterans."
+        }
+      ]
+    },
+    {
+      "id": "char_girls_code",
+      "name": "Empower Girls Code",
+      "description": "Funding professional software development courses, distributing notebooks, and creating worldwide technical mentoring communities for underserved young girls wanting a future in cybernetics and software engineering.",
+      "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800",
+      "featured": false,
+      "totalRaised": 12100,
+      "upcomingEvents": [
+        {
+          "title": "AI Hackathon & Mentoring Sprint",
+          "date": "2026-07-22",
+          "desc": "A remote intensive programming event targeting real-world environmental logic tasks."
+        }
+      ]
+    },
+    {
+      "id": "char_ocean_recovery",
+      "name": "Ocean Recovery Alliance",
+      "description": "Combating maritime plastic build-up through industrial-scale cleanup ships and creating marine preservation sanctuaries supported by local coastal communities and fishermen.",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=800",
+      "featured": false,
+      "totalRaised": 9400,
+      "upcomingEvents": [
+        {
+          "title": "Oceanic Cleanup Gala Night",
+          "date": "2026-08-30",
+          "desc": "Annual black-tie presentation summarizing our marine volume recoveries."
+        }
+      ]
+    },
+    {
+      "id": "char_mental_bonds",
+      "name": "Beyond the Green (Mind Focus)",
+      "description": "A dedicated mental health organization establishing free community clinics, emergency counseling lines, and nature-therapy retreat options for individuals dealing with intense isolation and anxiety.",
+      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800",
+      "featured": false,
+      "totalRaised": 15330,
+      "upcomingEvents": [
+        {
+          "title": "Mindfulness and Nature Walk Day",
+          "date": "2026-06-11",
+          "desc": "An interactive seminar on meditative pacing and wilderness wellness."
+        }
+      ]
+    }
+  ],
+  "draws": [
+    {
+      "id": "draw_1",
+      "date": "2026-04-30",
+      "drawNumbers": [
+        31,
+        35,
+        38,
+        40,
+        44
+      ],
+      "drawnBy": "System Auto",
+      "logicUsed": "random",
+      "prizePoolTotal": 4500,
+      "jackpotRollover": 1800,
+      "tier5Winners": [],
+      "tier4Winners": [
+        {
+          "userId": "usr_sub",
+          "name": "Alexander Mercer",
+          "payout": 400
+        }
+      ],
+      "tier3Winners": [
+        {
+          "userId": "usr_admin",
+          "name": "Sarah Jenkins",
+          "payout": 250
+        }
+      ],
+      "published": true,
+      "simulation": false
+    }
+  ],
+  "payouts": [
+    {
+      "id": "pay_1",
+      "userId": "usr_sub",
+      "userName": "Alexander Mercer",
+      "prizeTier": 4,
+      "amount": 400,
+      "proofImage": "https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?auto=format&fit=crop&q=80&w=400",
+      "status": "pending",
+      "requestDate": "2026-05-01"
+    }
+  ],
+  "currentJackpotRollover": 1800,
+  "totalDonationOnly": 2450
+}
